@@ -7,10 +7,10 @@
 <p align="center"><strong>先把素材收在本机，需要时再交给你常用的 AI。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Triwood-79/runnel/releases/tag/v0.1.1-alpha.3"><strong>下载 Windows 预览版</strong></a>
+  <a href="https://github.com/Triwood-79/Runnel/releases/latest"><strong>下载 Windows 预览版</strong></a>
   · <a href="README.md">English</a>
   · <a href="README.md#develop-and-validate">从源码构建</a>
-  · <a href="https://github.com/Triwood-79/runnel/issues/new/choose">反馈问题</a>
+  · <a href="https://github.com/Triwood-79/Runnel/issues/new/choose">反馈问题</a>
 </p>
 
 ## 边看边收
@@ -29,9 +29,9 @@
 
 ## 安装
 
-1. 打开下载页，下载 `Runnel_0.1.1_x64-setup.exe` 和 `SHA256SUMS.txt`。下载安装包无需登录 GitHub。
-2. 如需核对下载内容，在 PowerShell 运行 `Get-FileHash .\Runnel_0.1.1_x64-setup.exe -Algorithm SHA256`，与 `SHA256SUMS.txt` 比较。
-3. 这是未签名的预览版，Windows 可能显示 SmartScreen 提示。安装时如果缺少 Microsoft WebView2，安装程序需要联网补装。
+1. 打开下载页，下载 `Runnel_0.1.2_x64-setup.exe` 和 `SHA256SUMS.txt`。下载安装包无需登录 GitHub。
+2. 如需核对下载内容，在 PowerShell 运行 `Get-FileHash .\Runnel_0.1.2_x64-setup.exe -Algorithm SHA256`，与 `SHA256SUMS.txt` 比较。
+3. 0.1.1 用户需手动安装一次 0.1.2，之后可在「设置 → 软件更新」中手动检查或开启每周检查（默认关闭）；收集与交接仍完全离线。安装包未添加 Windows 发布者代码签名，可能触发 SmartScreen 提示。安装时如果缺少 Microsoft WebView2，安装程序需要联网补装。
 
 ## 第一次用
 
