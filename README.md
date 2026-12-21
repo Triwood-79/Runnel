@@ -7,7 +7,7 @@
 <p align="center"><strong>A local-first Windows app for collecting context and handing it to your AI.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Triwood-79/Runnel/releases/latest"><strong>Download Windows preview</strong></a>
+  <a href="https://github.com/Triwood-79/Runnel/releases/latest"><strong>Download for Windows 10/11</strong></a>
   · <a href="README.zh-CN.md">简体中文</a>
   · <a href="#develop-and-validate">Build from source</a>
   · <a href="https://github.com/Triwood-79/Runnel/issues/new/choose">Give feedback</a>
@@ -28,6 +28,8 @@ Select the materials you need, write what you want done, then use **Copy for AI*
 *Both screenshots use fictional sample material. Runnel keeps captures on your device and requires no account or AI API key.*
 
 ## Install and first run
+
+> **System requirement: Windows 10 (22H2+) or Windows 11 (64-bit) only. Windows 7 / 8 are not supported.**
 
 Get the Windows x64 preview from [GitHub Releases](https://github.com/Triwood-79/Runnel/releases). For bug reports, use [GitHub Issues](https://github.com/Triwood-79/Runnel/issues) and include the app version, Windows version and steps with synthetic material. Local packaging writes `Runnel_<version>_x64-setup.exe` under `target/public-release/release/bundle/nsis/`. Check the release notes for the Windows versions and upgrade scenarios verified for that exact installer.
 
