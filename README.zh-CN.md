@@ -7,7 +7,7 @@
 <p align="center"><strong>先把素材收在本机，需要时再交给你常用的 AI。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Triwood-79/Runnel/releases/latest"><strong>下载 Windows 预览版</strong></a>
+  <a href="https://github.com/Triwood-79/Runnel/releases/latest"><strong>下载 Windows 10/11 版</strong></a>
   · <a href="README.md">English</a>
   · <a href="README.md#develop-and-validate">从源码构建</a>
   · <a href="https://github.com/Triwood-79/Runnel/issues/new/choose">反馈问题</a>
@@ -28,6 +28,8 @@
 *截图中的骑行素材均为虚构示例。Runnel 在本机保存素材，无需注册账号或配置 AI API Key。*
 
 ## 安装
+
+> **系统要求：仅支持 Windows 10（22H2+）或 Windows 11（64 位），不支持 Windows 7 / 8。**
 
 1. 打开下载页，下载 `Runnel_0.1.2_x64-setup.exe` 和 `SHA256SUMS.txt`。下载安装包无需登录 GitHub。
 2. 如需核对下载内容，在 PowerShell 运行 `Get-FileHash .\Runnel_0.1.2_x64-setup.exe -Algorithm SHA256`，与 `SHA256SUMS.txt` 比较。
