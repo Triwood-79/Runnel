@@ -7,10 +7,10 @@
 <p align="center"><strong>A local-first Windows app for collecting context and handing it to your AI.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Triwood-79/runnel/releases/tag/v0.1.1-alpha.3"><strong>Download Windows preview</strong></a>
+  <a href="https://github.com/Triwood-79/Runnel/releases/latest"><strong>Download Windows preview</strong></a>
   · <a href="README.zh-CN.md">简体中文</a>
   · <a href="#develop-and-validate">Build from source</a>
-  · <a href="https://github.com/Triwood-79/runnel/issues/new/choose">Give feedback</a>
+  · <a href="https://github.com/Triwood-79/Runnel/issues/new/choose">Give feedback</a>
 </p>
 
 ## Collect as you work
@@ -29,11 +29,11 @@ Select the materials you need, write what you want done, then use **Copy for AI*
 
 ## Install and first run
 
-Get the Windows x64 preview from [GitHub Releases](https://github.com/Triwood-79/runnel/releases). For bug reports, use [GitHub Issues](https://github.com/Triwood-79/runnel/issues) and include the app version, Windows version and steps with synthetic material. Local packaging writes `Runnel_<version>_x64-setup.exe` under `target/public-release/release/bundle/nsis/`. Check the release notes for the Windows versions and upgrade scenarios verified for that exact installer.
+Get the Windows x64 preview from [GitHub Releases](https://github.com/Triwood-79/Runnel/releases). For bug reports, use [GitHub Issues](https://github.com/Triwood-79/Runnel/issues) and include the app version, Windows version and steps with synthetic material. Local packaging writes `Runnel_<version>_x64-setup.exe` under `target/public-release/release/bundle/nsis/`. Check the release notes for the Windows versions and upgrade scenarios verified for that exact installer.
 
-The NSIS installer installs for the current Windows user. It embeds the Microsoft WebView2 bootstrapper. If WebView2 is missing, the bootstrapper needs an internet connection to obtain the Microsoft runtime. Runnel itself has no network client, telemetry or updater. The installer is not a fully offline WebView2 installer. Windows10 22H2+ and Windows11 x64 are target platforms; separate compatibility checks remain required.
+The NSIS installer installs for the current Windows user. It embeds the Microsoft WebView2 bootstrapper. If WebView2 is missing, the bootstrapper needs an internet connection to obtain the Microsoft runtime. Capture and handoff work offline. Only checking for updates and downloading a confirmed update use the network. Weekly checks are off by default. GitHub Releases and, on connection or HTTP failures, Tencent COS can see the IP address and requested resource. Runnel sends no materials, clipboard content, device identifiers or telemetry. The installer is not a fully offline WebView2 installer. Windows10 22H2+ and Windows11 x64 are target platforms; separate compatibility checks remain required.
 
-An unsigned preview may trigger Windows SmartScreen. Obtain the installer only from a source you trust, check its supplied SHA256, and do not disable Windows security protections. Code signing/reputation is not provided by this preview.
+On 0.1.1, install the first update manually. From 0.1.2, use Settings → Software updates to check or opt into weekly checks. Runnel verifies each update automatically. Installation requires confirmation and restarts the app. The update signature is separate from Windows Authenticode. This preview may still trigger SmartScreen. Obtain the installer only from a source you trust, check its supplied SHA256, and keep Windows security protections enabled.
 
 New installations show three getting-started screens: shortcuts, how to hand materials to your AI, and privacy/excluded apps. Save shortcut edits before continuing. Empty shortcuts are disabled. Existing users keep their settings and do not see a forced introduction. Settings → About Runnel → Open getting-started guide lets you review it again.
 
